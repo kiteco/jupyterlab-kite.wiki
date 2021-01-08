@@ -4,7 +4,7 @@ If you are having issues installing Kite's JupyterLab plugin, first check that y
 
 In addition, if you have the [jupyterlab-lsp](https://github.com/krassowski/jupyterlab-lsp) extension installed, you must disable it for Kite's plugin to work.
 
-If you meet those requirements, then please [open an issue](https://github.com/kiteco/issue-tracker/issues/new?assignees=&labels=&template=bug_report.md&title=) in our issue tracker and provide the following information:
+If you meet those requirements, then please [open a bug report](https://github.com/kiteco/issue-tracker/issues) in our issue tracker and provide the following information:
 
 * Your OS
 * Your browser console logs
