@@ -11,6 +11,7 @@ If you meet those requirements, then please [open a bug report](https://github.c
 * Your OS
 * Your browser console logs
 * Your terminal console output (as much of as possible, not just the first or final line)
+* Generate Kite Application Logs (https://help.kite.com/article/96-contact-us-with-logs)
 * The output of `jupyter labextension list` and `jupyter server extension list` (for 3.x) or `jupyter serverextension list` (for 2.2.x)
 * The output of `pip list` or `conda list`
 * If you use conda, please [share your environment](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#sharing-an-environment)
